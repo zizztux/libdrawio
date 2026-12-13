@@ -95,5 +95,10 @@
     "h": 40,
     "aspect": "fixed",
     "title": "Switch left"
+  },
+  {
+    "xml": "&lt;mxGraphModel&gt;&lt;root&gt;&lt;mxCell id=\"0\"/&gt;&lt;mxCell id=\"1\" parent=\"0\"/&gt;&lt;mxCell id=\"2\" parent=\"1\" style=\"verticalLabelPosition=bottom;shadow=0;dashed=0;align=center;html=1;verticalAlign=top;shape=stencil(xVdRb4IwEP41PM5AoeDrgvNlT7pfUKFqY2kJdOr261coLBaF1dbFhIT0rr3vu7sPOLwwrfeoxB7wUV3iTHjhwgPgiCqCNlSagfSclHHuq+VeLZNuyVCBlWVJSfmypLyU1g9SlJRsCc7VrlpU/IBPJBfdccL2uCKi8YZvnv8q9zRXmGacMUmEcFZrngu/DIYIExr4QuGUMmiBBa6UteN41lZf3WoG5lBZPLC8B2tlgBU8CCt9t0gsCezA1r4J2AxADS+wwwqMsBIjrDCVljHlhOkGZYddxT9ZfpNh1Qj/V9gx1GQf6ox0Ov506ltCqVL+xKZ70CMj+LYaIzlLUrzCE8Uw4rzlTNTku9nS3lRv/qhGiZqH/8rRuwt+xGOSni50H4ESdhEBWkSY4gCdOZhF0DmENmnoJCKbWuosdBLR5NvlNonAphSTxTQioacx6GhskccgRGKUh87Cqh+DlrqLe8DCpiGRu7wTd3nPffdauOsbuut7WE4LgcfuAh+EMBO4wOfmG4Yo2TF1LsOs+ab3w582pB0v9hUkz/tBs39VAIuGGjJYGzEYPOQweSCDlRmD+f/VwKwL8OldiJ/ehfieLrRT18iMI3+zxkaq9tjVTNZa1a9Za/gB);fontSize=12;labelPosition=center;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;labelPerimeter=1;\" value=\"\" vertex=\"1\"&gt;&lt;mxGeometry height=\"40\" width=\"40\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;/root&gt;&lt;/mxGraphModel&gt;",
+    "w": 40,
+    "h": 40
   }
 ]</mxlibrary>
