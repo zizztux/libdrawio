@@ -70,6 +70,13 @@
     "title": "Set FF Simplified"
   },
   {
+    "xml": "&lt;mxGraphModel&gt;&lt;root&gt;&lt;mxCell id=\"0\"/&gt;&lt;mxCell id=\"1\" parent=\"0\"/&gt;&lt;mxCell id=\"2\" parent=\"1\" style=\"verticalLabelPosition=bottom;shadow=0;dashed=0;align=center;html=1;verticalAlign=top;shape=stencil(rVbBbsIwDP2aHocgaTeuUxmXSZMQXxDaFCzSJEozYPv6JU07ESBd6JCQkO3kvWfXdpvgvNkRSRM0JY2khU7wIkHoQBSQDTNuZCJH58ymztw5c96ZnNTUeZYM5NOSCWm8a6glgwpo6U41Wok9PUKpu+vAd1SBtlH8lkxfzRn7w3khODdCQPDGi5zFDRgBrj3yheORBrSmmirn7TSePOursybzmXMkaHkP1SqCavYYqvx9RFp4HNf6I4Zrkvlst6lwbjyhJ4nzDSn2WyU+eXlToLKN+NtoL5nXhqkvyJeTDcgJkOK8EooOqKmAMde+AzWtBNcNfNsj7Z9rgkB1+kuS2Gm4CvThWhxo6CmHMvURGPAzhGwEgq/hAmEwvdsaZujBaeAoEUOlfP63hjgEX0M6BuJCxJg8fBUoapqHRMQNoI+g6cnON2Gw5e5aQbldOP2rwlvph7NzNZRl/1o6+UN2VxUiFfQr8Q8JFzXoe/whElZRCtJ7itBuw8DuMd8DoVXXXrvala3XfUO0jh8=);fontSize=12;labelPosition=center;aspect=fixed;labelPerimeter=1;\" value=\"\" vertex=\"1\"&gt;&lt;mxGeometry height=\"60\" width=\"50\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;/root&gt;&lt;/mxGraphModel&gt;",
+    "w": 50,
+    "h": 60,
+    "aspect": "fixed",
+    "title": "Set FF Simplified"
+  },
+  {
     "xml": "&lt;mxGraphModel&gt;&lt;root&gt;&lt;mxCell id=\"0\"/&gt;&lt;mxCell id=\"1\" parent=\"0\"/&gt;&lt;mxCell id=\"2\" parent=\"1\" style=\"verticalLabelPosition=bottom;shadow=0;dashed=0;align=center;html=1;verticalAlign=top;shape=stencil(xVdRb4IwEP41PM5AoeDrgvNlT7pfUKFqY2kJdOr261coLBaF1dbFhIT0rr3vu7sPOLwwrfeoxB7wUV3iTHjhwgPgiCqCNlSagfSclHHuq+VeLZNuyVCBlWVJSfmypLyU1g9SlJRsCc7VrlpU/IBPJBfdccL2uCKi8YZvnv8q9zRXmGacMUmEcFZrngu/DIYIExr4QuGUMmiBBa6UteN41lZf3WoG5lBZPLC8B2tlgBU8CCt9t0gsCezA1r4J2AxADS+wwwqMsBIjrDCVljHlhOkGZYddxT9ZfpNh1Qj/V9gx1GQf6ox0Ov506ltCqVL+xKZ70CMj+LYaIzlLUrzCE8Uw4rzlTNTku9nS3lRv/qhGiZqH/8rRuwt+xGOSni50H4ESdhEBWkSY4gCdOZhF0DmENmnoJCKbWuosdBLR5NvlNonAphSTxTQioacx6GhskccgRGKUh87Cqh+DlrqLe8DCpiGRu7wTd3nPffdauOsbuut7WE4LgcfuAh+EMBO4wOfmG4Yo2TF1LsOs+ab3w582pB0v9hUkz/tBs39VAIuGGjJYGzEYPOQweSCDlRmD+f/VwKwL8OldiJ/ehfieLrRT18iMI3+zxkaq9tjVTNZa1a9Za/gB);fontSize=12;labelPosition=center;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;labelPerimeter=1;\" value=\"\" vertex=\"1\"&gt;&lt;mxGeometry height=\"40\" width=\"40\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;/root&gt;&lt;/mxGraphModel&gt;",
     "w": 40,
     "h": 40,
