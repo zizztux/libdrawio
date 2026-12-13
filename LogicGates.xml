@@ -14,13 +14,6 @@
     "title": "MUX_4x1"
   },
   {
-    "xml": "&lt;mxGraphModel&gt;&lt;root&gt;&lt;mxCell id=\"0\"/&gt;&lt;mxCell id=\"1\" parent=\"0\"/&gt;&lt;mxCell id=\"2\" value=\"\" style=\"verticalLabelPosition=bottom;shadow=0;dashed=0;align=center;html=1;verticalAlign=top;shape=stencil(rZXBboMwDIafhuMmmsC260THZadqT5CCaa2GJAoZ7d5+gYDUjAZRVomLfyf2ZxMnEc2aI1MQkZg1CgoT0W1ESMs0sj23MrGesxPT2JlHZ74NpmA1OCXnqJ5yLpVVv7BWHCuE0q1qjJYnOGNphu0ojqDRdF76EcXvdk330ayQQlgQlKLxPFd+G4yhMF7yrcujbNAaDGinDowXz/oZrGeSOiEi+T2pdgtSbR6TKvtcUdZrIBfNrBJqL832rDgdtPwW5U1C3Z2Oyd8fzkbiE6U+0QxOICnNKqlhhqZCzt2ZmmmqYt1pmzhGdy1bCHUxBO1H4CggVPWyCHMML/9mWBbBZ0jWlPEHYk0vfQofIp2dntsQG/LoZi6CMHDpxoRxPAi3rwDRDe54DXrXVXu1rsayHK/csYY1jVxIsFtEkNxD0E90YOjsQxMa137bZN571T1OvfAL);fontSize=12;labelPosition=center;aspect=fixed;\" vertex=\"1\" parent=\"1\"&gt;&lt;mxGeometry width=\"50\" height=\"60\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;/root&gt;&lt;/mxGraphModel&gt;",
-    "w": 50,
-    "h": 60,
-    "aspect": "fixed",
-    "title": "Flip-Flop Simplified"
-  },
-  {
     "xml": "&lt;mxGraphModel&gt;&lt;root&gt;&lt;mxCell id=\"0\"/&gt;&lt;mxCell id=\"1\" parent=\"0\"/&gt;&lt;object label=\"\" ProtoLabel=\"XM\" id=\"2\"&gt;&lt;mxCell parent=\"1\" style=\"shape=stencil(rVXBboMwDP2aXCcg6u4TY9qkaaq0w84BTLEaEpRktN3XL2CqFQ0oo5OQwC+2n22SF8ZjW4oaWBQoUQHjjyyKEimxtvCiHJhCZLDVxnnY+xzIIQzILIemsDVkjrBGGBSpBFqxzug9HDB3fQiqEgx2WXnCggfv0z48zrRSPglqZQcrF+s+mUDlY4MjJevpTwOr9vkr8B30NRL60+TbByEselpOdLdZRfV3pnAVT7KipSHRucFrVCuGF65jurmncBnP+z/sh6VUtw5vKc/E7HjskamDxuNUZPud0Z8qHy0PSB2uHL95pRitaIKXx4U2MFNQgVKSwMwMtdDKWfxqXbpXV879/I9oYwpRoTx5u//o4p5BNuAwE/PxDo6OxI/CWLTZGu30q0hBeoOi+ykOd1JvCYk7RUgGrRwT3FzgFeb5WWZr6dW61DIHYwd7YnTev8baoXQddMA3);html=1;resizable=0;fontSize=10;\" vertex=\"1\"&gt;&lt;mxGeometry height=\"10\" width=\"10\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;/object&gt;&lt;/root&gt;&lt;/mxGraphModel&gt;",
     "w": 10,
     "h": 10,
@@ -42,18 +35,25 @@
     "title": "HRectInterfacePort"
   },
   {
-    "xml": "&lt;mxGraphModel&gt;&lt;root&gt;&lt;mxCell id=\"0\"/&gt;&lt;mxCell id=\"1\" parent=\"0\"/&gt;&lt;mxCell id=\"2\" parent=\"1\" style=\"verticalLabelPosition=bottom;shadow=0;dashed=0;align=center;html=1;verticalAlign=top;shape=stencil(rZXBcsIgEIafJsc6EUzrtZPqpSftE2Cy6o4EGELVvn1JSDqiIYOZzuSyu7D/x7JsEprXR6YgISmrFRQmoR8JIWemke24dRMbuThnljrz6MxlZwpWgfOsOaqXNZfKer+wUhz3CKVbVRstT3DB0nTbURxBo2midJWk73ZN89G8kEJYEJSi9iI3cZuMoTCe+MbpKJu0AgPaeTvGq7PmzvrpYjOSOUdC1s9I5Z8RWumd1ts0rW2M1CzzxObDSjS3nlB1ab5jxemg5bcoB/l00xx/l9+fpmuNhQ/k46QjOAFRmu+lhhGaPXLuWmqkpIo1zfYQ6MOVPEPovl4D0H4GjgJCp47L4DMs/BShyo1CpBNS+BQ+RDbat8MQc/LfxYyC8I9xl2L8/Q1D3KVYRp3DwLV5KIzjQbh9BYjm5fZz0Huk55t1FZZlP3P7Sk65zkiCbRTBpJuIJNhEESyeqUE7VQIP3/7rQiOj3fYwc1qv+z+2jl8=);fontSize=12;labelPosition=center;aspect=fixed;\" value=\"\" vertex=\"1\"&gt;&lt;mxGeometry height=\"60\" width=\"50\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;/root&gt;&lt;/mxGraphModel&gt;",
+    "xml": "&lt;mxGraphModel&gt;&lt;root&gt;&lt;mxCell id=\"0\"/&gt;&lt;mxCell id=\"1\" parent=\"0\"/&gt;&lt;mxCell id=\"2\" value=\"\" style=\"verticalLabelPosition=bottom;shadow=0;dashed=0;align=center;html=1;verticalAlign=top;shape=stencil(rZXBboMwDIafhuMmmsC260THZadqT5CCaa2GJAoZ7d5+gYDUjAZRVomLfyf2ZxMnEc2aI1MQkZg1CgoT0W1ESMs0sj23MrGesxPT2JlHZ74NpmA1OCXnqJ5yLpVVv7BWHCuE0q1qjJYnOGNphu0ojqDRdF76EcXvdk330ayQQlgQlKLxPFd+G4yhMF7yrcujbNAaDGinDowXz/oZrGeSOiEi+T2pdgtSbR6TKvtcUdZrIBfNrBJqL832rDgdtPwW5U1C3Z2Oyd8fzkbiE6U+0QxOICnNKqlhhqZCzt2ZmmmqYt1pmzhGdy1bCHUxBO1H4CggVPWyCHMML/9mWBbBZ0jWlPEHYk0vfQofIp2dntsQG/LoZi6CMHDpxoRxPAi3rwDRDe54DXrXVXu1rsayHK/csYY1jVxIsFtEkNxD0E90YOjsQxMa137bZN571T1OvfAL);fontSize=12;labelPosition=center;aspect=fixed;\" vertex=\"1\" parent=\"1\"&gt;&lt;mxGeometry width=\"50\" height=\"60\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;/root&gt;&lt;/mxGraphModel&gt;",
     "w": 50,
-    "h": 59.99999999999999,
+    "h": 60,
     "aspect": "fixed",
-    "title": "RstSync"
+    "title": "FF Simplified"
   },
   {
     "xml": "&lt;mxGraphModel&gt;&lt;root&gt;&lt;mxCell id=\"0\"/&gt;&lt;mxCell id=\"1\" parent=\"0\"/&gt;&lt;mxCell id=\"2\" parent=\"1\" style=\"verticalLabelPosition=bottom;shadow=0;dashed=0;align=center;html=1;verticalAlign=top;shape=stencil(rZbBcoMgEIafxmMzCtrm2jHNpaekT0CUJDtBYJAm6dsXRTvBiENsZrzsLuz/7YKrEc7rI5E0QjGpJS10hFcRQmeigOyYcSMTuVhnFlvzaM1lZ3JSUetZM5Avayak8X5BJRnsgZZ2Va2VONELlLrbDvxIFegmij+i+N2saR6cF4JzAwKC107kJm6SEeDaEV9ZHWmSVlRTZb0d49WxfjprgTLriND6EalNgFTyHKn8c0ZZb/O0tiFSi8wRS8aVcG48voPE+Y4Up4MS37wc5VPNPfy7Z3013S1MXSAXJ57A8YjifC8UnaDZA2P29k60VJLmXt8F+nAlztR3Xj5oNwMDTn1Vh2WYYnj9N0NYBpchnVPGAGJOL10KFyKbfHfGIRL07GYGQbhlDFJMz4BxiEGKZVAdml6bl5UwOHC7r6C8mR792HfG8/lmXQVl2X9i+k7OOc5Agm0QwayTCCTYBBGkj/SgnWye4WM+7b6x1W67m3ut1/4OtI5f);fontSize=12;labelPosition=center;aspect=fixed;\" value=\"\" vertex=\"1\"&gt;&lt;mxGeometry height=\"60\" width=\"50\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;/root&gt;&lt;/mxGraphModel&gt;",
     "w": 50,
     "h": 59.99999999999999,
     "aspect": "fixed",
-    "title": "Flip-Flop Simplified"
+    "title": "Reset FF Simplified"
+  },
+  {
+    "xml": "&lt;mxGraphModel&gt;&lt;root&gt;&lt;mxCell id=\"0\"/&gt;&lt;mxCell id=\"1\" parent=\"0\"/&gt;&lt;mxCell id=\"2\" parent=\"1\" style=\"verticalLabelPosition=bottom;shadow=0;dashed=0;align=center;html=1;verticalAlign=top;shape=stencil(rZZRb4IwEMc/DY8z0Mrm64LzZckS4yeoUPViaZvSqfv2KxQWi5RVNOHl7tr7/+5aDiKcVQciaYRiUkma6wgvI4RORAHZMuNGJnK2zjS25sGai9bkpKTWs2IgX1ZMSOPdQCkZ7IAWdlWllTjSMxS63Q78QBXoOoo/ovjdrKkfnOWCcwMCgldO5CpukhHg2hFfWh1pkpZUU2W9LePFsX5aa4ZS64jQ6h6pdYBU8hyp7HNCWW/TtDZfIVqz1FFLhqVwZjy+k8TZluTHvRLfvBgEVPVF/LtoXTntNZy7QC5OPILjEcXZTig6QrMDxuz1HempJPXFvgl04VKcqO/AfNBuBgac+qoOyzDG8PowQ1gGl2E+pYwexJReuhQuRDr68gxDJOjZzQyCcMvopRgfAsMQvRSLoDo0vdQvK2Gw53ZfTnk9Pbq578zn09W6Eoqi+8Z0nZxynIEE3Xz7B2HSUQQirIMI5vc0oRltnuljPu6+udVsuxl8jdf+EDSOXw==);fontSize=12;labelPosition=center;aspect=fixed;labelPerimeter=1;\" value=\"\" vertex=\"1\"&gt;&lt;mxGeometry height=\"60\" width=\"50\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;/root&gt;&lt;/mxGraphModel&gt;",
+    "w": 50,
+    "h": 60,
+    "aspect": "fixed",
+    "title": "Set FF Simplified"
   },
   {
     "xml": "&lt;mxGraphModel&gt;&lt;root&gt;&lt;mxCell id=\"0\"/&gt;&lt;mxCell id=\"1\" parent=\"0\"/&gt;&lt;mxCell id=\"2\" connectable=\"0\" parent=\"1\" style=\"group\" value=\"\" vertex=\"1\"&gt;&lt;mxGeometry height=\"40\" width=\"40\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;mxCell id=\"3\" parent=\"2\" style=\"verticalLabelPosition=bottom;shadow=0;dashed=0;align=center;html=1;verticalAlign=top;shape=stencil(rZXBcsIgEIafJsc6EUzrtZPqpSftE2Cy6o4EGELVvn1JSDqiIYOZzuSyu7D/x7JsEprXR6YgISmrFRQmoR8JIWemke24dRMbuThnljrz6MxlZwpWgfOsOaqXNZfKer+wUhz3CKVbVRstT3DB0nTbURxBo2midJWk73ZN89G8kEJYEJSi9iI3cZuMoTCe+MbpKJu0AgPaeTvGq7PmzvrpYjOSOUdC1s9I5Z8RWumd1ts0rW2M1CzzxObDSjS3nlB1ab5jxemg5bcoB/l00xx/l9+fpmuNhQ/k46QjOAFRmu+lhhGaPXLuWmqkpIo1zfYQ6MOVPEPovl4D0H4GjgJCp47L4DMs/BShyo1CpBNS+BQ+RDbat8MQc/LfxYyC8I9xl2L8/Q1D3KVYRp3DwLV5KIzjQbh9BYjm5fZz0Huk55t1FZZlP3P7Sk65zkiCbRTBpJuIJNhEESyeqUE7VQIP3/7rQiOj3fYwc1qv+z+2jl8=);fontSize=12;labelPosition=center;aspect=fixed;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;\" value=\"\" vertex=\"1\"&gt;&lt;mxGeometry height=\"40\" width=\"20\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;mxCell id=\"4\" parent=\"2\" style=\"verticalLabelPosition=bottom;shadow=0;dashed=0;align=center;html=1;verticalAlign=top;shape=stencil(rZbBcoMgEIafxmMzCtrm2jHNpaekT0CUJDtBYJAm6dsXRTvBiENsZrzsLuz/7YKrEc7rI5E0QjGpJS10hFcRQmeigOyYcSMTuVhnFlvzaM1lZ3JSUetZM5Avayak8X5BJRnsgZZ2Va2VONELlLrbDvxIFegmij+i+N2saR6cF4JzAwKC107kJm6SEeDaEV9ZHWmSVlRTZb0d49WxfjprgTLriND6EalNgFTyHKn8c0ZZb/O0tiFSi8wRS8aVcG48voPE+Y4Up4MS37wc5VPNPfy7Z3013S1MXSAXJ57A8YjifC8UnaDZA2P29k60VJLmXt8F+nAlztR3Xj5oNwMDTn1Vh2WYYnj9N0NYBpchnVPGAGJOL10KFyKbfHfGIRL07GYGQbhlDFJMz4BxiEGKZVAdml6bl5UwOHC7r6C8mR792HfG8/lmXQVl2X9i+k7OOc5Agm0QwayTCCTYBBGkj/SgnWye4WM+7b6x1W67m3ut1/4OtI5f);fontSize=12;labelPosition=center;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;\" value=\"\" vertex=\"1\"&gt;&lt;mxGeometry height=\"40\" width=\"20\" x=\"20\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;/root&gt;&lt;/mxGraphModel&gt;",
@@ -93,5 +93,12 @@
     "h": 40,
     "aspect": "fixed",
     "title": "Switch left"
+  },
+  {
+    "xml": "&lt;mxGraphModel&gt;&lt;root&gt;&lt;mxCell id=\"0\"/&gt;&lt;mxCell id=\"1\" parent=\"0\"/&gt;&lt;mxCell id=\"2\" parent=\"1\" style=\"verticalLabelPosition=bottom;shadow=0;dashed=0;align=center;html=1;verticalAlign=top;shape=stencil(rZXBcsIgEIafJsc6EUzrtZPqpSftE2Cy6o4EGELVvn1JSDqiIYOZzuSyu7D/x7JsEprXR6YgISmrFRQmoR8JIWemke24dRMbuThnljrz6MxlZwpWgfOsOaqXNZfKer+wUhz3CKVbVRstT3DB0nTbURxBo2midJWk73ZN89G8kEJYEJSi9iI3cZuMoTCe+MbpKJu0AgPaeTvGq7PmzvrpYjOSOUdC1s9I5Z8RWumd1ts0rW2M1CzzxObDSjS3nlB1ab5jxemg5bcoB/l00xx/l9+fpmuNhQ/k46QjOAFRmu+lhhGaPXLuWmqkpIo1zfYQ6MOVPEPovl4D0H4GjgJCp47L4DMs/BShyo1CpBNS+BQ+RDbat8MQc/LfxYyC8I9xl2L8/Q1D3KVYRp3DwLV5KIzjQbh9BYjm5fZz0Huk55t1FZZlP3P7Sk65zkiCbRTBpJuIJNhEESyeqUE7VQIP3/7rQiOj3fYwc1qv+z+2jl8=);fontSize=12;labelPosition=center;aspect=fixed;\" value=\"\" vertex=\"1\"&gt;&lt;mxGeometry height=\"60\" width=\"50\" as=\"geometry\"/&gt;&lt;/mxCell&gt;&lt;/root&gt;&lt;/mxGraphModel&gt;",
+    "w": 50,
+    "h": 59.99999999999999,
+    "aspect": "fixed",
+    "title": "RstSync"
   }
 ]</mxlibrary>
